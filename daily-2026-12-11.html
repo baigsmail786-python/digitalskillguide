@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Articles — 11 December 2026 | Digitalskillguide</title>
+<meta name="description" content="Daily Articles — 11 December 2026 | Digitalskillguide: fresh guides and articles published on 11 December 2026.">
+<meta property="og:title" content="Daily Articles — 11 December 2026 | Digitalskillguide">
+<meta property="og:description" content="Daily Articles — 11 December 2026 | Digitalskillguide: fresh guides and articles published on 11 December 2026.">
+<meta property="og:image" content="https://baigsmail786-python.github.io/digitalskillguide/assets/img/img-1c0d1588b144.png">
+<link rel="canonical" href="https://baigsmail786-python.github.io/digitalskillguide/daily-2026-12-11.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XB2F0QNCRS"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XB2F0QNCRS');
+</script>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.65;color:#1a1a1a}
+h1{font-size:1.9em;line-height:1.25}h2{font-size:1.45em;margin-top:1.6em}h3{font-size:1.2em;margin-top:1.4em}h4{margin-bottom:.2em}
+.meta{color:#555;font-size:.9em}.desc{color:#333;font-style:italic}.intro{color:#444}
+article{border-top:1px solid #ddd;padding-top:8px;margin-top:28px}
+.keep{margin-top:40px;border-top:2px solid #333;padding-top:12px}
+header a{font-weight:700;text-decoration:none}
+h2.old-h3{font-size:1.2em;font-weight:700;margin:1.4em 0 1em;color:inherit}</style>
+</head>
+<body>
+<header><a href="./">Home</a></header>
+<main>
+<h1>Daily Articles — 11 December 2026 | Digitalskillguide</h1>
+<p class="intro">Published on 11 December 2026. Fresh guides and articles for today.</p>
+<article class="art"><h2><a href="./how-beginners-use-python-generators-and-yield-to-handle-large-data.html">How Beginners Use Python Generators and Yield to Handle Large Data</a></h2>
+<p class="meta">Category: Programming &bull; Keyword: how to use Python generators for beginners</p>
+<p class="desc">Learn Python generators for beginners: use yield to produce values one at a time, save memory on large data, and read big files line by line.</p>
+<p><strong>Short answer:</strong> A Python generator produces values one at a time instead of building a whole list in memory first. You write a function with yield instead of return, and each next value is made only when your loop asks for it. That makes generators handy for large files and long sequences you only pass through once.</p>
+<p>You learn how to use Python generators for beginners by replacing return with yield inside one small function. A generator then produces values one at a time, and your loop asks for each next value only when it needs that value. You keep memory light because Python never builds the whole collection first.</p>
+<p>Most beginners build a list of a million squares first, so memory fills before the loop even starts. They then blame Python for slowness, although the list choice caused the waste.</p>
+<p>You will finish with a counting generator, a one line generator expression, and a calm way to read large files.</p>
+<h2>What a Generator Does</h2>
+<p>A generator hands your code one value, pauses, and waits until your code asks for another value. You learn how to use Python generators for beginners by picturing a counter that yields one, then two, then three, pausing after each number. Python remembers the paused place for the next request.</p>
+<h3>Values One at a Time</h3>
+<p>Lazy production means the generator calculates each value at the moment your loop requests it. A counter up to five yields one number, waits, and only then works out the following number. This timing saves memory once your loop finishes with earlier values.</p>
+<h3>Yield Pauses, Return Ends</h3>
+<p>The yield keyword sends one value out and freezes the function with all local variables intact. Return works differently, because return sends a final value and closes the function for good. You choose yield for step by step sequences and return for one final answer.</p>
+<h2>Write Your First Generator</h2>
+<p>Your first generator needs a normal function definition, a loop, and one yield line inside that loop. This section shows how to use Python generators for beginners through a count_up_to function that yields each number up to a limit. Calling it hands back a generator object without running the body yet.</p>
+<h3>A Function With Yield Inside</h3>
+<p>You write def count_up_to with a limit, then loop from one upward while the current number stays within that limit. Inside the loop, you yield the current number and then add one before the loop repeats. Python spots yield and treats the function as a generator function.</p>
+<h3>Loop Over It Like a List</h3>
+<p>A for loop pulls values from a generator exactly as it pulls items from a list. The generator wakes, yields, and pauses again each round. Printing count_up_to with a limit of three shows one, two, and three on separate lines.</p>
+<h2>Generator or List: Which One Fits</h2>
+<p>Lists store every value at once, while generators store only the recipe for making the next value. Squares as a list hold every square in memory, but squares as a generator produce each square on request. You pick by asking whether you need every value later or one pass now.</p>
+<h3>Memory and One Pass Only</h3>
+<p>Memory stays small with a generator, because Python keeps the paused state rather than the full sequence. A million squares as a generator still occupy little space, since only one square exists at any moment. One pass consumes the generator completely.</p>
+<h3>When a Plain List Is Better</h3>
+<p>You choose a list whenever your code needs indexing, sorting, length checks, or several passes over the same values. Menu names suit a list, because you read them again and again. You read <a href="./how-beginners-use-python-lists-to-store-and-sort-items.html">How Beginners Use Python Lists to Store and Sort Items?</a> when storing and sorting items matters more than saving memory.</p>
+<h2>Generator Expressions in One Line</h2>
+<p>A generator expression builds a generator inside one compact line, much like a list comprehension without the storage. This part explains how to use Python generators for beginners when a full function feels heavier than the job deserves. Adding squares inside sum shows the pattern in one line.</p>
+<h3>Round Brackets, Not Square</h3>
+<p>Square brackets store every result, while round brackets store almost nothing. You write the expression, loop variable, and range inside round brackets. You compare both forms in <a href="./how-beginners-use-python-list-comprehensions-to-write-shorter-code.html">How Beginners Use Python List Comprehensions to Write Shorter Code?</a> before choosing one for your own code.</p>
+<h3>Use Them Inside sum and max</h3>
+<p>Functions like sum, max, and min consume a generator expression directly. You pass squares for numbers up to one hundred into sum, and Python adds each square as it arrives. No temporary list appears, so memory stays flat.</p>
+<h2>Read a Large File Line by Line</h2>
+<p>Large text files reward generators, because you process one line at a time instead of loading the whole file. A generator function opens the file, loops over its lines, and yields each cleaned line to your main code. Your main code then counts words or searches names without holding every line.</p>
+<h3>Yield Each Cleaned Line</h3>
+<p>Inside the generator, you strip spaces and newline characters from each line before you yield it. Skipping blank lines keeps your main loop simple. Yielding stripped lines from a long log file turns messy input into tidy values one by one.</p>
+<h3>Process Without Loading It All</h3>
+<p>Your main loop receives one cleaned line, handles it, and then asks the generator for the next line. Memory stays steady for a thousand lines or a million. Data tools lean on generators for logs, exports, and records.</p>
+<h2>Common Beginner Mistakes</h2>
+<p>Most generator surprises come from forgetting that a generator runs once and then empties. This final section rounds out how to use Python generators for beginners by naming the two traps new coders meet first. Looping twice and getting nothing the second time teaches the lesson fast.</p>
+<h3>A Used Generator Is Empty</h3>
+<p>Once your loop consumes the final value, the generator holds nothing more and quietly yields nothing on later passes. Beginners loop once to print and again to count, then see a zero count. You fix this by calling the generator function again, which creates a fresh generator with full values.</p>
+<h3>No Length and No Indexing</h3>
+<p>Generators offer no length and no index access, because Python cannot know future values without producing them. Asking for the third value directly fails, so you loop or convert to a list. Converting to a list suits small sequences, while looping suits large ones that would fill memory.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>What is a generator in Python?</h4><p>A generator is an object that produces values one at a time when your code asks for the next one. You create one from a function containing yield or from a generator expression in round brackets. It suits long sequences and large files that you pass through once.</p>
+<h4>What does yield do in Python?</h4><p>Yield sends one value out of a function and pauses the function with its variables saved. The next request resumes the function from that exact paused line. Return differs, because return ends the function instead of pausing it.</p>
+<h4>How is a generator different from a list?</h4><p>A list stores every value in memory and lets you index, sort, and revisit items freely. A generator stores only its paused state and produces each value on request during one pass. You trade reuse and indexing for much lighter memory use.</p>
+<h4>What is a generator expression in Python?</h4><p>A generator expression is a one line generator written with round brackets instead of square brackets. It reads like a list comprehension, but Python produces values lazily rather than storing them. Passing one into sum or max shows the pattern clearly.</p>
+<h4>When should I use a generator instead of a list?</h4><p>You choose a generator for large data, long sequences, or file lines that you process once in order. You choose a list when you need sorting, indexing, length, or repeated passes over the same values. Size and reuse decide the question in most beginner projects.</p>
+<h4>Can I loop over a generator twice?</h4><p>No, one generator supports a single pass, and the second loop simply finds nothing left. You call the generator function again to create a fresh generator for another pass. Converting small results into a list also works when reuse matters.</p>
+<h4>How do generators help with large files?</h4><p>A generator yields one cleaned line at a time, so your program never loads the whole file into memory. Your loop handles each line and then requests the next one. Memory stays steady even as the file grows far beyond your available space.</p>
+<h4>What happens when a generator runs out of values?</h4><p>Python raises StopIteration behind the scenes, and a for loop treats that signal as a normal finish. Your loop simply ends without printing an error message. Calling next by hand on an empty generator surfaces that same signal directly.</p>
+</article>
+<article class="art"><h2><a href="./how-beginners-use-ai-to-write-excel-formulas-without-guessing.html">How Beginners Use AI to Write Excel Formulas Without Guessing</a></h2>
+<p class="meta">Category: AI &bull; Keyword: how to use AI to write Excel formulas for beginners</p>
+<p class="desc">Use AI to write Excel formulas as a beginner: describe your layout and goal, paste the formula, test one row by hand, and fix errors calmly.</p>
+<p><strong>Short answer:</strong> You can use AI to write an Excel formula by describing your columns, your goal, your Excel version and the cell where the answer goes. The AI then returns a formula you paste into one cell and test against a row you calculated by hand. Always check the result before you fill the formula down the whole column.</p>
+<p>You learn how to use AI to write Excel formulas for beginners by describing one clear goal in plain English. The AI replies with a formula, and you paste that formula into one cell and test it against your own hand calculation. Careful checking turns a clever guess into a result you can trust.</p>
+<p>Most beginners paste the first formula down a thousand rows without testing a single row. They then trust wrong totals for weeks, because nobody compared the output against reality.</p>
+<p>You will finish with a clear prompt pattern, a safe testing habit, and calm fixes for common errors.</p>
+<h2>Why AI Is Good at Formulas</h2>
+<p>Formulas follow strict rules with a fixed set of functions, so a language model handles their patterns well. You learn how to use AI to write Excel formulas for beginners by naming the goal when you forget the exact SUMIFS syntax. You supply meaning, and the AI supplies brackets and function names.</p>
+<h3>A Small Rule-Based Language</h3>
+<p>Excel formulas combine function names, cell references, and operators in predictable patterns that repeat across millions of spreadsheets. A conditional total always names a sum range, a criteria range, and a condition in the same order. The AI has seen this shape countless times.</p>
+<h3>Where It Guesses Wrong</h3>
+<p>The AI guesses whenever your description leaves gaps about columns, versions, or edge cases. It may invent a column letter, choose a function your Excel lacks, or assume your dates follow one format. Detail closes those gaps before risky assumptions fill them.</p>
+<h2>The Four Things to Tell the AI</h2>
+<p>A strong formula prompt names your layout, your goal, your Excel version, and the destination cell. This section shows how to use AI to write Excel formulas for beginners with region in column B, amount in column D, and the answer in H2. Four facts remove most guessing before the AI writes a single bracket for you.</p>
+<h3>Layout, Goal and Version</h3>
+<p>You describe each relevant column with its letter and its contents, such as region names in column B from row two downward. You state the goal plainly, like totalling North region amounts only. You add your Excel version, because newer functions lack support in older copies.</p>
+<h3>Where the Result Goes</h3>
+<p>The destination cell shapes the formula, because references shift depending on where the answer lives. Telling the AI that the answer goes in H2 lets it write ranges that point at the right rows. You mention dragging plans, since that choice changes fixed references.</p>
+<h2>Write a Prompt That Works</h2>
+<p>Clear prompts produce testable formulas, while vague prompts need repairs. You read <a href="./what-is-prompt-engineering-and-how-do-beginners-learn-it.html">What is Prompt Engineering and How Do Beginners Learn It?</a> for the wider skill behind every clear request you write. A weak ask beside a clear ask for one region total shows the difference instantly.</p>
+<h3>Weak Prompt vs Clear Prompt</h3>
+<p>A weak prompt leaves every column and version to chance. A clear prompt names columns B and D, states the North condition, gives the Excel version, and names cell H2. The clear version earns a formula you can verify within a minute.</p>
+<h3>Sample Rows Without Real Data</h3>
+<p>Two or three invented sample rows help the AI picture your layout without exposing real customer details. You invent names, regions, and amounts that mirror your columns, and you state the expected answer for those rows. Expected answers give you both a checking target.</p>
+<h2>Paste, Test One Row, Then Fill</h2>
+<p>Testing protects you, because one wrong reference quietly corrupts every row you fill. This habit sits at the heart of how to use AI to write Excel formulas for beginners without spreading silent mistakes. Testing one region total by hand catches errors in a single cell.</p>
+<h3>Check by Hand First</h3>
+<p>You calculate the expected answer yourself from a few visible rows before you paste anything. You then paste the formula into one cell and compare its result against your number. A mismatch sends you back to the AI with useful evidence.</p>
+<h3>Edge Cases: Blank and Zero</h3>
+<p>Blank cells and zero amounts expose weak formulas that handle tidy rows perfectly. You test a row with a missing amount and a row with a zero, then watch how the formula responds. You report strange results so the AI can add handling.</p>
+<h2>Ask the AI to Explain It</h2>
+<p>Explanation turns one borrowed formula into knowledge you keep for the next spreadsheet. Breaking a SUMIFS formula into its three parts shows how each range and condition earns its place. You also explore <a href="./how-beginners-use-chatgpt-to-learn-a-new-skill-with-better-prompts.html">How Beginners Use Chatgpt to Learn a New Skill with Better Prompts?</a> when you want stronger questions for every tool.</p>
+<h3>Piece by Piece in Plain Words</h3>
+<p>You ask the AI to explain each part of the formula separately, naming what every range and condition does. Plain words reveal whether the formula matches your goal. You save the explanation beside the spreadsheet.</p>
+<h3>Learn the Pattern for Next Time</h3>
+<p>Each explanation teaches a reusable pattern, such as the order of ranges inside SUMIFS or the role of fixed references. Next time, you may write the formula yourself and ask the AI only to check it. This handover builds real skill with every spreadsheet.</p>
+<h2>Common Mistakes and Fixes</h2>
+<p>Formula errors look alarming, but most carry simple causes you can name and fix calmly. This final section completes how to use AI to write Excel formulas for beginners by matching common errors with their usual fixes. A name error fixed by naming your Excel version shows how one missing fact caused the whole problem.</p>
+<h3>Wrong Version, Wrong Function</h3>
+<p>Newer functions like XLOOKUP exist only in recent Excel versions, so older copies reject them with a name error. You tell the AI your exact version and ask for an alternative that your copy supports. The AI then swaps in an older function that everyone can open.</p>
+<h3>Commas, Semicolons and Fixed Ranges</h3>
+<p>Some regional settings expect semicolons between arguments, while other settings expect commas. You mention your separator style, and the AI rewrites the formula to match. You also ask for fixed ranges with dollar signs whenever dragging must keep one range still.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>Can AI write Excel formulas for beginners?</h4><p>Yes, AI writes common formulas well when you describe your layout, goal, version, and destination cell clearly. You still test the result against a hand calculation before filling it anywhere. Clear input plus careful checking produces formulas you can trust.</p>
+<h4>What should I tell AI before asking for a formula?</h4><p>You tell it your column layout, your goal in one sentence, your Excel version, and the cell for the answer. Invented sample rows with an expected result help even more. Each fact removes one guess from the reply.</p>
+<h4>How do I check an AI formula is correct?</h4><p>You calculate the expected answer by hand from a few rows, then paste the formula into one cell and compare. You also test blank and zero cases before filling the formula down. A mismatch gives you exact evidence for a follow up question.</p>
+<h4>Why did AI give me a function my Excel does not have?</h4><p>The AI assumed a newer Excel version because your prompt never named your version. Older copies reject newer functions with a name error. You state your version and ask for an alternative your copy supports.</p>
+<h4>Can AI write formulas for Google Sheets too?</h4><p>Yes, you name Google Sheets in your prompt, because its function set and separators differ slightly from Excel. The same layout, goal, and destination details still guide the answer. You test one cell by hand there as well.</p>
+<h4>Should I paste my real spreadsheet data into AI?</h4><p>You invent sample rows that mirror your layout instead of pasting real customer or financial details. Column letters, data types, and an expected answer give the AI everything it needs. Fake rows protect privacy while keeping the formula accurate.</p>
+<h4>How do I fix an Excel formula error with AI?</h4><p>You paste the formula, name the error message, describe your layout, and state the result you expected. The AI can then pinpoint the broken reference, separator, or function. You test the repaired formula on one cell before filling it.</p>
+<h4>How do I stop a formula breaking when I drag it down?</h4><p>You ask the AI for fixed references with dollar signs on ranges that must stay still while dragging. Relative references move with each row, which suits row by row calculations. Naming your dragging plan in the prompt prevents the problem early.</p>
+</article>
+<article class="art"><h2><a href="./how-beginners-use-retargeting-ads-to-bring-back-website-visitors.html">How Beginners Use Retargeting Ads to Bring Back Website Visitors</a></h2>
+<p class="meta">Category: Digital Marketing &bull; Keyword: retargeting ads for beginners small business</p>
+<p class="desc">Retargeting ads for beginners: add a pixel, build warm audiences from past visitors, cap frequency, and bring people back to one clear page.</p>
+<p><strong>Short answer:</strong> Retargeting ads are shown only to people who already visited your website or interacted with your business, instead of to strangers. A pixel or tag records the visit, the platform groups those visitors into an audience, and your ad reminds that audience to come back. It works best when your site already gets some traffic and you cap how often each person sees the ad.</p>
+<p>This guide covers retargeting ads for beginners small business owners can run without chasing strangers. A visitor views your prices, leaves, and forgets you, until a gentle reminder ad brings your name back. Warm visitors already know you, so a small budget stretches further with them.</p>
+<p>Most beginners show the same ad to everyone who ever visited, for months, without any limit. They then annoy past buyers and waste money on people with no remaining interest.</p>
+<p>You will finish with one pixel, audiences sorted by intent, capped frequency, and honest measurement.</p>
+<h2>What Retargeting Is</h2>
+<p>Retargeting speaks to people who already met your business, rather than introducing you to cold strangers. This guide explains retargeting ads for beginners small business teams can test with one pricing page audience. A pricing page visitor seeing a reminder on Instagram later that week shows the idea in action.</p>
+<h3>Warm Visitors, Not Strangers</h3>
+<p>Warm visitors already recognise your name, your offer, and roughly your prices from their earlier visit. Your reminder only needs to reopen a decision they started, not explain your whole business from zero. That head start explains the appeal, because fewer impressions usually move warm visitors toward enquiry.</p>
+<h3>Retargeting vs Remarketing Words</h3>
+<p>People use retargeting and remarketing loosely, and platforms blur the words in their own menus. Many marketers reserve remarketing for email follow ups and retargeting for display and social ads. You focus on the audience and message, because the label matters far less than the setup.</p>
+<h2>How the Pixel and Audience Work</h2>
+<p>A small tag on your website quietly records visits, and the ad platform turns those visits into audiences. You install the pixel once, and it notes page views, product views, and completed enquiries. Those recorded events let you build groups like pricing viewers from the last thirty days.</p>
+<h3>Tag Records the Visit</h3>
+<p>The pixel fires when a page loads and sends the platform a note about which page the visitor viewed. Different pages carry different meaning, because a pricing view signals stronger intent than a blog read. You name events clearly during setup, so later audiences rest on clean signals.</p>
+<h3>Audience Rules and Time Windows</h3>
+<p>Audience rules combine a page or event with a time window, such as visitors from the last thirty days grouped as one audience. Shorter windows hold fresher intent, while longer windows gather more people with cooler interest. You match the window to your buying cycle, because a house purchase and a haircut follow different clocks.</p>
+<h2>Build Audiences by Intent</h2>
+<p>Intent sorting keeps retargeting ads for beginners small business budgets can afford, because strong intent groups deserve first spending. Checkout abandoners treated apart from casual readers shows why one audience for everyone wastes money. You start with the warmest group, prove results, and only then widen toward cooler visitors.</p>
+<h3>Pricing and Cart Viewers First</h3>
+<p>Pricing viewers, cart viewers, and enquiry starters sit closest to a decision, so your first campaign targets them. Their numbers stay small, but each person already weighed your offer seriously. A modest daily budget covers this group, because the audience size limits how much you can spend.</p>
+<h3>Exclude People Who Already Bought</h3>
+<p>Exclusions stop your ads chasing people who already purchased, enquired, or booked with you. You build an exclusion audience from thank you page visits and customer lists, then apply it to every campaign. Clean exclusions protect goodwill, because recent buyers dislike adverts begging them to buy again.</p>
+<h2>Write Ads That Match the Visit</h2>
+<p>Matching messages keep retargeting ads for beginners small business visitors actually welcome, because the ad continues their earlier conversation. A service reminder landing on the same service page the visitor viewed keeps the journey coherent. You write one clear promise per audience, and the landing page repeats that promise word for word.</p>
+<h3>Message Follows What They Saw</h3>
+<p>Pricing viewers hear about value and next steps, while blog readers hear an invitation to explore your services. Cart viewers see the product they left behind, with a simple reason to return and finish. Specific messages outperform generic ones, because recognition does half the persuading for you.</p>
+<h3>One Landing Page, One Next Step</h3>
+<p>Every retargeting ad sends people to one focused page with one obvious next step. You read <a href="./how-beginners-build-a-landing-page-that-turns-visitors-into-customers.html">How Beginners Build a Landing Page That Turns Visitors into Customers?</a> before sending paid clicks toward a cluttered homepage. A single call to action, like booking a call, keeps returning visitors moving instead of browsing.</p>
+<h2>Frequency Caps and Exclusions</h2>
+<p>Frequency caps limit how often one person sees your ad across a day or a week. This guide treats retargeting ads for beginners small business owners run as a reminder, never as a shadow. Capping weekly views so the ad stays welcome protects both your budget and your reputation.</p>
+<h3>Do Not Follow People Forever</h3>
+<p>Short windows and sensible caps stop your ad haunting someone long after their interest cooled. You refresh creative every few weeks, because the same image fades into background noise quickly. You also watch comments and hides, since annoyed reactions warn you before sales data does.</p>
+<h3>Stop Ads After Purchase</h3>
+<p>Purchase exclusions end the reminders the moment someone buys, books, or sends an enquiry. Your thank you page event feeds the exclusion audience automatically, so nobody needs manual list cleaning daily. You check the exclusion setup monthly, because a broken event quietly restarts ads to buyers.</p>
+<h2>Measure Without Fooling Yourself</h2>
+<p>Honest measurement separates real gains from visitors who would have returned anyway. Comparing enquiries before and after the campaign gives a rough baseline for judging the reminder effect. You also study <a href="./how-beginners-run-their-first-facebook-ad-on-a-small-budget.html">How Beginners Run Their First Facebook Ad on a Small Budget?</a> for budget habits that suit small tests.</p>
+<h3>Clicks, Returns and Enquiries</h3>
+<p>You track clicks, return visits, and enquiries together, because clicks alone flatter weak campaigns. A tagged link shows which returning visitors arrived from your ad rather than from search. Enquiries and sales carry the final verdict, since attention without action pays no bills.</p>
+<h3>Some Would Return Anyway</h3>
+<p>Warm audiences include people who planned to return without any ad at all. Platforms happily claim credit for those returns, so reported results often overstate the true lift. You compare enquiry rates against your earlier baseline, and you keep budgets modest until the pattern repeats.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>What are retargeting ads?</h4><p>Retargeting ads appear only to people who already visited your website or interacted with your business. A pixel records the visit, and the platform groups those visitors into an audience for your reminder. Warm audiences usually respond faster than cold strangers.</p>
+<h4>How do retargeting ads work?</h4><p>A tag on your site records page views and key events like pricing views or enquiries. The platform builds audiences from those events inside a time window you choose. Your ad then reminds that audience on social feeds and other websites.</p>
+<h4>What is the difference between retargeting and remarketing?</h4><p>Marketers often use retargeting for display and social ads aimed at past visitors. They often reserve remarketing for email follow ups to people already on a list. Platforms blur both words, so you check the audience definition instead of trusting the label.</p>
+<h4>Do I need a pixel for retargeting ads?</h4><p>Yes, a pixel or tag records the visits that your audiences depend on. Without recorded events, the platform cannot know who viewed your pricing page. You install the tag once and confirm events fire before spending.</p>
+<h4>How much traffic do I need for retargeting?</h4><p>You need enough visitors for the platform to build a usable audience, so very quiet sites struggle at first. Pricing and cart audiences fill slowest, because fewer people reach those pages. Longer time windows help small sites gather a workable group.</p>
+<h4>How often should people see my retargeting ad?</h4><p>A few views per week usually remind without irritating, and caps enforce that limit automatically. Exact settings depend on your platform and buying cycle, so you watch frequency reports weekly. Rising hides and negative comments signal that people see you too often.</p>
+<h4>Should I exclude past customers from retargeting?</h4><p>Yes, exclusions stop ads begging recent buyers to purchase the same thing again. A thank you page event or a customer list feeds the exclusion audience. You may still run a separate campaign for repeat services later.</p>
+<h4>How do I know if retargeting ads are working?</h4><p>You compare clicks, return visits, and enquiries against your baseline from before the campaign. Tagged links show which returns came from your ads rather than from search. Repeated enquiry growth at a modest cost signals a working campaign.</p>
+</article>
+<article class="art"><h2><a href="./how-beginners-use-typography-hierarchy-to-guide-readers-through-a-design.html">How Beginners Use Typography Hierarchy to Guide Readers Through a Design</a></h2>
+<p class="meta">Category: Graphic Design &bull; Keyword: typography hierarchy in graphic design for beginners</p>
+<p class="desc">Typography hierarchy for beginners: order headline, subheading and body with size, weight, colour and spacing so readers know what to read first.</p>
+<p><strong>Short answer:</strong> Typography hierarchy is ordering text by importance so a reader knows what to read first, what comes next and what can wait. You build it with size, weight, colour, case and spacing, usually across three or four clear levels such as headline, subheading, body and caption. If two levels look almost the same, readers cannot tell which one matters more.</p>
+<p>A poster fails fast when every line shouts at the same size and weight. You use typography hierarchy in graphic design for beginners to give one line the loudest voice and let the rest support it quietly.</p>
+<p>Picture the same poster with a huge headline, a calmer offer line and small details near the bottom. Your eye lands on the headline first, drops to the offer next and only then reads the date and place. Nothing on the page changed except the order your eyes follow.</p>
+<p>This guide shows you how to build that order with size, weight, colour, case and spacing.</p>
+<h2>What Hierarchy Does for Readers</h2>
+<p>Hierarchy tells readers what deserves attention first, what supports it next and what can wait until later. You study typography hierarchy in graphic design for beginners through a cafe menu, where dish names stand out and prices sit in a steady column. A hungry reader scans the names, checks a price and chooses within seconds.</p>
+<h3>First, Next and Later</h3>
+<p>You rank every line before you style it, because rank decides the treatment each line receives. The headline earns the first look, the subheading earns the second look and the body text carries the detail. Captions and footers wait quietly until a reader wants them.</p>
+<h3>Scanning Instead of Reading All</h3>
+<p>Most readers scan a design before they commit to reading every word on it. Clear levels turn that scan into a path, since big and dark lines act like signposts. A reader who finds the main point quickly usually stays for the supporting detail. That quick path also helps busy readers decide within moments whether the design deserves more time.</p>
+<h2>The Three or Four Levels</h2>
+<p>Three or four levels cover almost every beginner design, from a social post to a printed flyer. You keep the count low so each level keeps a clear gap from its neighbours. A flyer shows the pattern well with a headline, an offer line, detail text and a small footer. A fourth level only earns its place when readers truly need that extra layer of detail.</p>
+<h3>Headline and Subheading</h3>
+<p>The headline carries the main promise and takes the largest size on the page. The subheading adds one supporting idea at a clearly smaller size or a lighter weight. You read <a href="./design-fundamentals-colour-typography-layout.html">Design Fundamentals Colour Typography Layout</a> to see how these levels sit inside a full layout.</p>
+<h3>Body Text and Captions</h3>
+<p>Body text stays at a comfortable reading size and keeps one steady style throughout. Captions sit smaller and quieter under photos, charts or price notes. Readers still find captions easily, yet captions never compete with the headline for attention.</p>
+<h2>Size and Weight Signals</h2>
+<p>Size sends the fastest signal, since readers treat bigger text as louder text. Weight sends the next signal, since bold letters pull the eye even at the same size. You combine both signals with care so levels never blur into each other. You see typography hierarchy in graphic design for beginners working whenever one line clearly outranks another.</p>
+<h3>Bigger Reads as Louder</h3>
+<p>You make each level clearly bigger than the level below it, never just a touch bigger. A small gap looks like a mistake, while a bold gap looks like a decision. Readers trust the order when every step down feels deliberate and calm.</p>
+<h3>Bold Without Bigger</h3>
+<p>Bold text can rank above regular text without any size change at all. A bold subheading above regular body text shows this clearly on a simple flyer. You save bold for true rank, because bolding everything cancels the signal completely.</p>
+<h2>Colour, Case and Spacing</h2>
+<p>Colour, case and spacing refine the order after size and weight set the main ranks. You apply typography hierarchy in graphic design for beginners here by darkening key lines and softening quiet ones. A grey caption under a photo shows how colour alone can lower a level.</p>
+<h3>Dark Text Comes Forward</h3>
+<p>Dark text on a light background comes forward, while pale text steps back. You keep body text dark enough for easy reading and reserve pale tones for captions. You read <a href="./how-beginners-use-colour-theory-to-choose-colours-that-work-together.html">How Beginners Use Colour Theory to Choose Colours That Work Together?</a> before you pick those tones.</p>
+<h3>Space Groups Related Lines</h3>
+<p>Space groups related lines and separates groups that carry different jobs. You leave more room above a heading than below it, so the heading hugs its own section. Readers follow those gaps without noticing them, and the page feels organised at once. Even small spacing changes can shift the whole reading order on a crowded page.</p>
+<h2>Build a Simple Type Scale</h2>
+<p>A type scale gives you fixed sizes for every level, so you stop guessing on each new design. You choose the sizes once, write them down and reuse them everywhere. A poster scale might pair a large headline with a medium subheading and small body text.</p>
+<h3>Steps That Look Different</h3>
+<p>Each step in your scale should look different from its neighbours at a glance. You test the scale on real words, since short labels can hide weak gaps. Weak gaps show up fast once a long headline wraps onto two lines.</p>
+<h3>Reuse the Same Levels Everywhere</h3>
+<p>You reuse the same levels across pages, posts and printed pieces for one project. Readers learn your system once and then read every new piece faster. Consistency also saves you time, because styling choices shrink to a short fixed list.</p>
+<h2>Test It Like a Reader</h2>
+<p>Testing turns your opinion about the design into evidence from a fresh pair of eyes. You judge typography hierarchy in graphic design for beginners by blurring the design and watching what still stands out. The headline should survive the blur while captions fade into the background.</p>
+<h3>The Squint Test</h3>
+<p>You squint at the design or shrink it to a tiny size on your screen. Strong levels still separate clearly, while weak levels merge into one grey block. You widen the weakest gap first and then test the design again.</p>
+<h3>Count Your Text Styles</h3>
+<p>You count every distinct text style on the page, including colours and weights. A count beyond four styles usually signals clutter rather than extra clarity. You merge the closest styles until the order reads cleanly from across the room.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>What is typography hierarchy in graphic design?</h4><p>Typography hierarchy orders text by importance so readers know what to read first, next and later. You build the order with size, weight, colour, case and spacing across a few clear levels.</p>
+<h4>How many levels of typographic hierarchy do I need?</h4><p>Most beginner designs need three or four levels, such as headline, subheading, body and caption. Extra levels usually blur the order instead of adding clarity for readers.</p>
+<h4>How do size and weight create hierarchy?</h4><p>Bigger text reads as louder text, so size gives each level its main rank. Bold weight can lift a line above regular text even when both lines share one size.</p>
+<h4>What is a type scale in design?</h4><p>A type scale is a fixed set of text sizes for every level in a design. You choose the sizes once and reuse them, so each level keeps a clear gap from its neighbours.</p>
+<h4>How do I test if my typography hierarchy works?</h4><p>You squint at the design or shrink it and watch which lines still stand out. The headline should stay clear while captions fade, and weak gaps need a wider step.</p>
+<h4>What happens when all text is the same size?</h4><p>Readers lose the reading order and must work through every line with equal effort. Many readers quit early, since nothing tells them where the main point sits.</p>
+<h4>Can colour alone create typography hierarchy?</h4><p>Colour can support hierarchy, since dark text comes forward and pale text steps back. Colour alone rarely carries the whole order, so you pair it with size and weight changes.</p>
+<h4>How is typography hierarchy different from white space?</h4><p>Hierarchy ranks text by importance, while white space covers the empty area around elements. Spacing supports hierarchy by grouping related lines, yet ranking itself comes from the text treatment.</p>
+</article>
+<article class="art"><h2><a href="./how-freelancers-handle-revision-requests-without-endless-free-changes.html">How Freelancers Handle Revision Requests Without Endless Free Changes</a></h2>
+<p class="meta">Category: Freelancing &bull; Keyword: how freelancers handle revision requests from clients</p>
+<p class="desc">Handle freelance revision requests: set included rounds upfront, group feedback into one list, and quote extra changes before doing free work.</p>
+<p><strong>Short answer:</strong> You handle revision requests by agreeing the number of included rounds before the project starts, then sorting each request into included changes, open decisions and new work. Included changes go into one grouped round with a return date. Extra rounds or new deliverables get a short written quote before you start them, so free changes never pile up silently.</p>
+<p>The fifth round of tiny changes lands in your inbox after you already delivered the final files. You learn how freelancers handle revision requests from clients so one polite reply resets the boundary without harming the relationship.</p>
+<p>Picture that reply naming the rounds you already completed, the changes you will still make and the price for anything extra. The client reads a calm plan instead of a refusal. Work moves forward, and free changes stop piling up in silence.</p>
+<p>This guide shows you how to set rounds early, group feedback and quote extra work with confidence.</p>
+<h2>Set the Rounds Before You Start</h2>
+<p>You set the number of included rounds before the project starts, while everyone still feels friendly. You practise how freelancers handle revision requests from clients by naming two grouped rounds inside a design quote. The client signs with clear eyes, and later requests meet a written limit.</p>
+<h3>Included Rounds in Writing</h3>
+<p>You write the round count into the quote, the contract and the first project email. Plain words beat vague promises, since nobody can argue with a number both sides accepted. You read <a href="./how-beginners-write-a-freelance-contract-that-protects-their-work.html">How Beginners Write a Freelance Contract That Protects Their Work?</a> to place that number well. A client who reads that limit early rarely argues about it later in the project.</p>
+<h3>What Counts as One Round</h3>
+<p>One round means one grouped list of changes and one revised version from you. Small notes arriving across five separate days still form one round once you group them. You explain that grouping early, so clients gather their thoughts before they send them.</p>
+<h2>Check the Agreement First</h2>
+<p>You reread the agreement before you answer any new batch of notes. The quote tells you how many rounds you promised and which deliverables those rounds cover. A calm check stops you from promising free work in a rushed reply. That short pause also gives your reply a steadier and more professional tone overall.</p>
+<h3>Rounds Used and Rounds Left</h3>
+<p>You count rounds used and rounds left, then state both numbers in your reply. Clients respect a limit they can see, especially when you show the count plainly. The same count also protects you from quietly doing a fourth round for free.</p>
+<h3>Change of Direction Is New Work</h3>
+<p>A new direction differs from a revision, since a revision refines work the client already approved. Swapping the whole concept, audience or format starts fresh work with fresh pricing. You name that difference kindly and offer a quote for the new direction.</p>
+<h2>Gather Feedback in One List</h2>
+<p>You gather feedback into one list before you touch the files again. Notes scatter across chat, email and calls, and scattered notes create missed changes and repeat work. One merged list gives you a single source you can tick off. You see how freelancers handle revision requests from clients calmly whenever one list replaces scattered messages.</p>
+<h3>One Contact, One List</h3>
+<p>You ask one contact person to collect comments from their team into one list. Several voices sending separate notes often contradict each other without knowing it. One contact resolves those clashes on their side before the list reaches you. That single channel also keeps your inbox far easier to manage daily.</p>
+<h3>Ask About Unclear Notes First</h3>
+<p>You ask about unclear notes before you start the round, never halfway through it. A short question now saves a full extra round later. Clients usually answer fast once they see you protecting their included rounds.</p>
+<h2>Sort Requests Into Three Groups</h2>
+<p>You sort every request into included changes, open decisions and new work. Sorting shows how freelancers handle revision requests from clients without drama, since each item lands in a fair group. A colour choice awaiting client approval shows a decision, not a revision.</p>
+<h3>Included, Decision, New Work</h3>
+<p>Included changes refine the agreed deliverable inside your promised rounds. Decisions need a client answer before you can finish, such as picking between two colours. New work adds deliverables or directions outside the original agreement and needs its own quote. Clear groups stop small favours from quietly growing into unpaid extra project work.</p>
+<h3>Share the Sort With the Client</h3>
+<p>You share the sorted list with the client before you begin the round. The client sees exactly what this round covers and what sits outside it. Surprises vanish, because both sides read the same plan in writing.</p>
+<h2>Reply in Writing With a Date</h2>
+<p>You reply in writing and name a return date for the revised version. Writing creates a record both sides can check when memories differ later. A clear date also stops daily chase messages from filling your inbox.</p>
+<h3>What Changes in This Round</h3>
+<p>Your reply lists the changes you will make in this round in plain words. You also name the decisions you still need from the client. The client confirms the list, and you start work with full confidence. A confirmed list also gives you a simple checklist for the work ahead.</p>
+<h3>What Needs a Separate Quote</h3>
+<p>Your reply names extra items and attaches a short quote for them. You keep the tone helpful, since extra work still earns you money. You read <a href="./how-do-freelancers-handle-scope-creep-without-losing-the-client.html">How Do Freelancers Handle Scope Creep without Losing the Client?</a> for trickier cases.</p>
+<h2>When Rounds Run Out</h2>
+<p>Rounds running out calls for a pause, not an apology or a silent free round. You show how freelancers handle revision requests from clients by pointing to the agreement and offering the next round as paid work. Help stays available, and your time keeps its price.</p>
+<h3>Pause and Point to the Agreement</h3>
+<p>You pause before starting extra changes and point to the round count both sides accepted. A short factual message works better than a long defensive one. Most clients accept the limit once they see it in their own signed quote.</p>
+<h3>Quote the Next Round Calmly</h3>
+<p>You quote the next round with a price, a scope and a return date. Clients who value the change pay happily, and clients who skip it save you hours. Either answer beats endless free changes that drain your week. A calm quote keeps the door open for future paid work together.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>How many revision rounds should a freelancer include?</h4><p>Many freelancers include two grouped rounds, and some include three for larger projects. You pick a number that fits the price and write it into the quote before work starts.</p>
+<h4>What counts as one revision round?</h4><p>One round covers one grouped list of changes and one revised version from you. Notes arriving across several days still form one round once you group them together.</p>
+<h4>How do I reply when a client asks for more changes?</h4><p>You thank the client, state rounds used and rounds left, and list what the next round covers. Extra items get a short written quote before you start them.</p>
+<h4>What if my contract never set a revision limit?</h4><p>You set a fair limit now in writing and apply it from the next round onward. You explain the change calmly and add a round count to every future quote.</p>
+<h4>How do I charge for extra revision rounds?</h4><p>You quote a fixed price for the round, name its scope and give a return date. The client approves the quote in writing before you begin the extra work.</p>
+<h4>How is a revision different from scope creep?</h4><p>A revision refines an agreed deliverable inside your included rounds. Scope creep adds new deliverables or a new direction outside the agreement, so it needs fresh pricing.</p>
+<h4>What if feedback comes from several people at once?</h4><p>You ask one contact person to merge team comments into one list. That contact resolves clashing notes on their side before the list reaches you.</p>
+<h4>Should revision requests be in writing?</h4><p>Yes, writing creates a record both sides can check when memories differ. A written list also lets you sort requests and confirm the round before you start.</p>
+</article>
+<article class="art"><h2><a href="./how-beginners-use-jcuts-and-lcuts-in-capcut-for-smooth-edits.html">How Beginners Use J-Cuts and L-Cuts in CapCut for Smooth Edits</a></h2>
+<p class="meta">Category: Video Editing &bull; Keyword: how to use J-cuts and L-cuts in CapCut for beginners</p>
+<p class="desc">Use J-cuts and L-cuts in CapCut: extract audio, overlap sound and picture, and make dialogue and B-roll edits feel smooth for beginners today.</p>
+<p><strong>Short answer:</strong> A J-cut starts the next clip audio before its picture appears, so viewers hear what is coming before they see it. An L-cut lets the current clip audio continue over the next picture, which suits a voice carrying over B-roll. In CapCut you extract the audio onto its own track, then trim the audio and video edges separately to create the overlap.</p>
+<p>Two talking clips slam together and the join jars your ears at once. You learn how to use J cuts and L cuts in CapCut for beginners so the next voice arrives a breath before the next face.</p>
+<p>Picture the same join with sound leading the picture by a fraction of a second. Your brain expects the new speaker before the cut lands. The edit feels smooth, and viewers stay inside the story.</p>
+<p>This guide shows you both cuts, the CapCut steps behind them and the mistakes that sound wrong.</p>
+<h2>Hard Cuts vs Split Edits</h2>
+<p>A hard cut changes picture and sound at the exact same frame. Split edits offset sound from picture, and that small offset smooths the join. You study how to use J cuts and L cuts in CapCut for beginners through two interview clips with a jarring hard cut.</p>
+<h3>Picture and Sound Together</h3>
+<p>Hard cuts suit fast montages, punch lines and sudden scene changes with real energy. Dialogue scenes suffer under hard cuts, since voices start and stop like doors slamming. Viewers feel each join even when they cannot name the problem. Fast cuts still work well when the scene itself carries strong natural energy.</p>
+<h3>Offset Sound Smooths the Join</h3>
+<p>Offset sound gives the ear a bridge across the picture change. The ear accepts the new scene early, so the eye follows without a jolt. You read <a href="./how-beginners-add-smooth-transitions-in-capcut-that-do-not-distract-viewers.html">How Beginners Add Smooth Transitions in CapCut That Do Not Distract Viewers?</a> for gentler joins.</p>
+<h2>What a J-Cut Does</h2>
+<p>A J cut starts the next clip audio before its picture appears on screen. Viewers hear what comes next, and curiosity pulls them across the cut. A phone ringing before the phone appears shows the trick in its simplest form. You see how to use J cuts and L cuts in CapCut for beginners clearly in that ringing phone moment.</p>
+<h3>Next Sound Arrives Early</h3>
+<p>You drag the next clip audio earlier so it begins over the current picture. The current speaker still fills the frame while the next voice enters. That early sound announces the change before the picture confirms it.</p>
+<h3>Pull the Viewer Forward</h3>
+<p>Early sound creates a small question in the viewer mind about the next scene. The picture cut then answers that question within a second or two. Editors love the pull, since viewers rarely look away mid question. That tiny moment of curiosity keeps thumbs away from the skip button.</p>
+<h2>What an L-Cut Does</h2>
+<p>An L cut lets the current clip audio continue over the next picture. The voice carries on while the picture moves to a new angle or detail. A speaker voice continuing over a product close up shows the pattern clearly. The technique suits interviews, tutorials and product videos with equal ease today.</p>
+<h3>Current Sound Carries Over</h3>
+<p>You extend the current audio past the picture cut into the next clip. The thought finishes over fresh visuals instead of stopping at the join. Viewers hear one smooth sentence across two different pictures.</p>
+<h3>Voice Over B-Roll</h3>
+<p>B roll gives viewers something new to watch while a voice explains it. The speaker introduces a product, and the picture cuts to hands using it. Sound holds the thread, so the visual change never breaks the idea. Viewers connect the spoken words with the action they see on screen.</p>
+<h2>Build Both in CapCut</h2>
+<p>CapCut builds both cuts once audio sits on a track of its own. You practise how to use J cuts and L cuts in CapCut for beginners by extracting audio and dragging one edge past the cut. Separate edges give you full control over the overlap. A duplicate timeline lets you test both versions without risking your edit.</p>
+<h3>Extract Audio to Its Own Track</h3>
+<p>You select the clip and use the extract audio option in CapCut. The sound drops onto its own track under the picture track. You read <a href="./how-beginners-cut-pauses-and-mistakes-out-of-videos-in-capcut.html">How Beginners Cut Pauses and Mistakes Out of Videos in CapCut?</a> to tidy dialogue first.</p>
+<h3>Trim Edges Separately</h3>
+<p>You trim the audio edge and the video edge as separate pieces now. Dragging audio earlier creates a J cut, and extending audio later creates an L cut. You play the join back and adjust the overlap by ear. You nudge the edge frame by frame until the join sounds natural.</p>
+<h2>Choose the Right Cut Each Time</h2>
+<p>Each cut serves a different moment, so you choose by the feeling you want. A new idea arriving early suits a J cut, while a lingering thought suits an L cut. A question heard over the listener face shows a J cut at work. Your ears usually settle the choice faster than any written rule could.</p>
+<h3>New Idea Early or Thought Lingers</h3>
+<p>You pick a J cut when the next scene should announce itself with sound. You pick an L cut when the current thought deserves room to finish. The choice takes seconds once you hear both versions aloud.</p>
+<h3>Interviews, Tutorials and Vlogs</h3>
+<p>Interviews use J cuts for questions and L cuts for answers over reaction shots. Tutorials use L cuts while hands demonstrate the step a voice describes. Vlogs use J cuts to preview the next location before the picture arrives. Each format rewards the cut that matches its natural speaking rhythm best.</p>
+<h2>Mistakes That Sound Wrong</h2>
+<p>Small timing errors turn a smooth split edit into a messy one. You review how to use J cuts and L cuts in CapCut for beginners by trimming an overlap that swallows the first word. Careful playback catches nearly every problem before viewers hear it.</p>
+<h3>Overlap Too Long or Too Short</h3>
+<p>A long overlap confuses viewers about which scene owns the sound. A tiny overlap still jars, since the ear gets no real bridge. You adjust in small steps and trust your ears over the timeline.</p>
+<h3>Fades That Hide Clicks</h3>
+<p>Short audio fades hide clicks and pops at trimmed edges. You add a brief fade wherever two audio pieces meet. The join then sounds clean, and viewers focus on words instead of edits. Clean edges make the whole edit feel more polished and professional overall.</p>
+<h2>Frequently Asked Questions</h2>
+<h4>What is a J-cut in video editing?</h4><p>A J cut starts the next clip audio before its picture appears. Viewers hear what comes next first, and the picture cut answers their curiosity a moment later.</p>
+<h4>What is an L-cut in video editing?</h4><p>An L cut lets the current clip audio continue over the next picture. The voice finishes its thought while viewers watch a new angle or supporting detail.</p>
+<h4>What is the difference between a J-cut and an L-cut?</h4><p>A J cut brings the next sound in early, before the next picture. An L cut carries the current sound forward, past the picture change into the next clip.</p>
+<h4>How do I make a J-cut in CapCut?</h4><p>You extract the next clip audio onto its own track in CapCut. Then you drag that audio earlier so it starts over the current picture before the cut.</p>
+<h4>How do I extract audio in CapCut?</h4><p>You select the clip and choose the extract audio option in CapCut. The sound moves onto its own track, and you can trim it apart from the picture.</p>
+<h4>When should I use an L-cut over B-roll?</h4><p>You use an L cut when a voice explains something viewers should also see. The voice continues while B roll shows the product, place or action in detail.</p>
+<h4>How long should the audio overlap be?</h4><p>Most overlaps run from a fraction of a second to about two seconds. You adjust by ear, since dialogue pace and scene energy change the right length.</p>
+<h4>Why does my split edit sound messy?</h4><p>A messy split edit usually has an overlap that runs too long or too short. You trim in small steps, add short fades at audio edges and play the join back.</p>
+</article>
+<section class="keep">
+<h2>Keep reading</h2>
+<ul>
+<li><a href="./daily-2026-12-10.html">Yesterday: 10 December 2026 articles</a></li>
+<li><a href="./daily-2026-12-09.html">9 December 2026 articles</a></li>
+<li><a href="./">Back to the homepage</a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
